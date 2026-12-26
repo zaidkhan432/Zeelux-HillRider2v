@@ -37,6 +37,8 @@ chmod +x gradlew
 ```
 The APK will be generated at `app/build/outputs/apk/debug/app-debug.apk`.
 
+`debug.keystore` is excluded by `.gitignore`. Both GitHub Actions and the root Gradle `ensureDebugKeystore` task automatically restore `debug.keystore` from `debug.keystore.base64` (or generate a standard debug keystore via `keytool` if missing), so no manual upload or signing secrets are required for debug builds.
+
 ## Signed Release APK / AAB
 1. Create an upload keystore:
    ```bash
