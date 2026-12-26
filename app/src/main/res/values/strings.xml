@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">ZeeLux HillRider</string>
+    <string name="brand_name">ZEELUX</string>
+    <string name="tagline">Conquer Every Hill. Master Every Ride.</string>
+    <string name="menu_play">PLAY</string>
+    <string name="menu_garage">GARAGE</string>
+    <string name="menu_worlds">WORLDS</string>
+    <string name="menu_upgrades">UPGRADES</string>
+    <string name="menu_settings">SETTINGS</string>
+    <string name="label_gas">GAS</string>
+    <string name="label_brake">BRAKE</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_resume">RESUME</string>
+    <string name="label_restart">RESTART</string>
+    <string name="label_main_menu">MAIN MENU</string>
+    <string name="label_next_level">NEXT LEVEL</string>
+    <string name="label_level_complete">LEVEL COMPLETE!</string>
+    <string name="label_game_over">RUN OVER</string>
+    <string name="label_settings">SETTINGS</string>
+    <string name="label_garage">GARAGE</string>
+    <string name="label_upgrades">UPGRADE SHOP</string>
+    <string name="label_worlds">WORLDS</string>
+    <string name="label_select_level">SELECT LEVEL</string>
+    <string name="label_reset_progress">RESET PROGRESS</string>
+    <string name="label_reset_confirm_title">Reset All Progress?</string>
+    <string name="label_reset_confirm_body">This will erase all coins, unlocked vehicles, upgrades, completed levels, and high scores. This cannot be undone.</string>
+    <string name="label_cancel">CANCEL</string>
+    <string name="label_confirm">RESET</string>
+    <string name="desc_hero_bg">ZeeLux HillRider sunlit mountain racing scene</string>
+    <string name="desc_garage_bg">ZeeLux motorsport garage interior</string>
+    <string name="desc_back">Back</string>
+    <string name="desc_pause">Pause game</string>
+    <string name="desc_zoom_in">Zoom in</string>
+    <string name="desc_zoom_out">Zoom out</string>
+    <string name="desc_tilt_left">Tilt back</string>
+    <string name="desc_tilt_right">Tilt forward</string>
+</resources>

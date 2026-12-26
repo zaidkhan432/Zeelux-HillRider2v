@@ -1,0 +1,6 @@
+{
+  "name": "ZeeLux HillRider",
+  "description": "2D side-scrolling physics-based hill-climbing racing game with 11 vehicles, 6 worlds, 30+ levels, 4 game modes, and vehicle upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
